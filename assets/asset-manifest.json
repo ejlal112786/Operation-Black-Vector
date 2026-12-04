@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "pipelinePhase": "Phase 1 asset-pipeline verification",
+  "assets": [
+    {
+      "id": "khronos-fox-test",
+      "filename": "models/characters/fox-khronos-test-d97044e7.glb",
+      "category": "characters",
+      "intendedUse": "Technical GLTFLoader/rendering/animation test only; not a production-realism asset and not spawned in normal missions.",
+      "retrievedAt": "2026-10-10",
+      "sourceUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Fox/glTF-Binary/Fox.glb",
+      "sourceDirectory": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox",
+      "originalAuthors": [
+        {
+          "name": "PixelMannen",
+          "contribution": "Original model",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+        },
+        {
+          "name": "tomkranis",
+          "contribution": "Rigging and animation",
+          "license": "CC-BY-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        },
+        {
+          "name": "@AsoboStudio and @scurest",
+          "contribution": "Conversion to glTF",
+          "license": "CC-BY-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        }
+      ],
+      "licenseNames": ["CC0-1.0", "CC-BY-4.0"],
+      "licenseUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Fox/LICENSE.md",
+      "requiredAttribution": "Fox model: PixelMannen (CC0 1.0); rigging and animation: tomkranis (CC BY 4.0); glTF conversion: @AsoboStudio and @scurest (CC BY 4.0). Include the CC BY 4.0 license link when redistributing.",
+      "modificationNotice": "Downloaded GLB is byte-for-byte unchanged. The in-game diagnostic preview applies temporary scene-level fit scaling and a 180-degree Y rotation; it does not edit the source asset.",
+      "fileSizeBytes": 162852,
+      "sha256": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7",
+      "validation": {
+        "status": "PASS",
+        "tool": "Khronos gltf-validator",
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "checkedAt": "2026-10-10",
+        "externalUris": []
+      },
+      "scaleAndOrientation": {
+        "sourceUpAxis": "+Y (glTF 2.0)",
+        "sourceScaleEdited": false,
+        "diagnosticPreviewTargetHeightMeters": 1.25,
+        "diagnosticPreviewYawDegrees": 180,
+        "normalization": "Runtime scene-group fit only; original GLB bytes/transforms remain unchanged"
+      },
+      "resources": {
+        "meshCount": 1,
+        "primitiveCount": 1,
+        "vertices": 1728,
+        "triangles": 576,
+        "materials": 1,
+        "materialModel": "Metallic-roughness PBR; metallicFactor 0; roughnessFactor 0.58; base-color texture",
+        "images": [
+          {
+            "mimeType": "image/png",
+            "dimensions": [1024, 1024],
+            "embeddedInGlb": true
+          }
+        ],
+        "skins": 1,
+        "skinJoints": 24,
+        "animations": ["Survey", "Walk", "Run"],
+        "externalDependencies": []
+      },
+      "qualityNote": "Stylized sample character used to verify the pipeline; it is not a realistic or production-ready OPERATION: BLACK VECTOR character asset."
+    }
+  ]
+}
